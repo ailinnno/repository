@@ -1,0 +1,224 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lato", sans-serif
+}
+
+.nav_link {
+  text-decoration: none;
+  color: gray;
+  font-size: 22px;
+}
+
+.nav_list {
+  display: flex;
+  justify-content: space-around;
+  background-color: black;
+  align-items: center;
+  height: 90px;
+}
+
+.nav_link:hover{
+  color: white;
+  border-bottom: lightsalmon solid 2px;
+}
+
+.img{
+  height: 30px;
+  width: 30px;
+}
+
+.button{
+  background-color: white ;
+  color: gray;
+  font-size: 22px;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.button:hover{
+  color: rgb(255, 255, 255);
+}
+
+.featured_card:hover .featured_price {
+  margin-bottom: 1.5rem;
+}
+
+.featured_tag {
+  background-color: rgb(255, 170, 0);
+  padding: 0.5rem 1rem;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: medium;
+  position: absolute;
+  transform: rotate(-90deg);
+  margin-left: -70px;
+  text-transform: uppercase;
+}
+
+.featured_img {
+  height: 214px;
+  width: 200px;
+  margin-bottom: 1rem;
+}
+
+.featured_card {
+  position: relative;
+  text-align: center;
+  background-color: #fff;
+  padding-top: 2rem;
+  border: 1px solid lightgrey;
+  overflow-y: hidden;
+  transition: 0.3s;
+  width: 350px;
+  margin-top: 20px;
+  padding-bottom: 70px;
+}
+
+.featured_title {
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.featured_title,
+.featured_price {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.featured_price {
+  display: block;
+  color: black;
+  transition: 0.3s;
+}
+
+.featured_card:hover {
+  box-shadow: 0 12px 32px hsla(0, 0%, 7%, 0.1);
+  padding: 2rem 0 3rem 0;
+}
+
+.featured_card:hover .featured_button {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.featured_card:hover .featured_price {
+  margin-bottom: 1.5rem;
+}
+
+.featured_button {
+  font-size: 0.9rem;
+  transform: translateY(1rem);
+  opacity: 0;
+}
+.button {
+  background-color: rgb(36, 34, 34);
+  color: gray;
+  padding: 12px 17px;
+  border: none;
+  margin-left: 10px;
+}
+
+.flex-container{
+  display: flex;
+  justify-content: space-between;
+  flex-flow: wrap;
+  margin-left: 80px;
+  margin-right: 80px;
+}
+
+.slogan-main{
+  display: flex;
+  margin: 40px;
+  height: 500px;
+  margin-bottom: 50px;
+}
+
+.h1{
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+}
+
+.logo{
+  width: 600px;
+  height: 400px;
+  margin-top: 50px;
+}
+
+.osno{
+  display: flex;
+  margin: 40px;
+  gap: 40px;
+  height: 500px;
+}
+
+.p{
+  display: flex;
+  align-items: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  font-size: large;
+}
+
+.osnov{
+  border: black solid 1px;
+  width: 700px;
+}
+
+.name{
+  margin: 50px;
+  margin-left: 100px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 900;
+}
+
+footer{
+  background-color: black;
+}
+
+.footer{
+  display: flex;
+  justify-content: space-around;
+}
+
+.con{
+ text-decoration: none; 
+ color: white;
+}
+
+.contacts{
+  margin: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.navigat{
+  margin: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ol-f{
+  color:white;
+}
+
+.f-logo{
+  margin: 100px;
+  height: 100px;
+  width: 100px;
+}
+
+.p-f{
+  color: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
